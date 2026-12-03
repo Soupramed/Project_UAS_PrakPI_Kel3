@@ -1,5 +1,7 @@
 # SportFind — demo UAS Penelusuran Informasi
 
+**[Buka demo website SportFind di Vercel](https://project-uas-prak-pi-kel3.vercel.app/)**
+
 ## Cara memakai
 
 1. Buka `dist/index.html` di browser (langsung dari Finder atau Explorer). Tidak perlu instalasi, internet, atau Elasticsearch untuk mode demo browser.
