@@ -13,6 +13,16 @@ Proyek ini adalah implementasi sistem temu kembali informasi (*Information Retri
 
 ---
 
+## Demo Website SportFind
+
+**[Buka SportFind — Mesin Pencari Berita Olahraga](https://detiksport-search-demo-kel3.timelyvine6.chatgpt.site/)**
+
+Demo sementara melalui ChatGPT Sites; akses memerlukan akun yang memiliki izin. Tautan publik Vercel belum tersedia.
+
+[Kode sumber website SportFind](https://github.com/MuhammadRazi07/Project_UAS_PrakPI_Kel3/tree/main/sportfind-web).
+
+---
+
 ## Fitur & Arsitektur Sistem
 
 1. **Crawling & Deduplikasi Korpus**
